@@ -1,7 +1,87 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>holzwerkstatt</title><link rel="stylesheet" href="style.css">
-<h1>holzwerkstatt</h1>
-<p>Apps für iPhone. / Apps for iPhone.</p>
-<ul><li><a href="tracks/">Tracks</a></li><li><a href="papershare/">PaperShare</a></li><li><a href="intervals/">Intervals</a></li><li><a href="wherelog/">Wherelog</a></li></ul>
-<p><a href="privacy.html">Datenschutz / Privacy</a> · <a href="impressum.html">Impressum / Legal notice</a></p>
+<!doctype html>
+<html lang="de" class="hw-leseseite">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aufbau und Gestaltung: holzwerkstatt/design, plattformen/corporate.md § 6.1 (H-022). Bausteine in assets/ (DESIGN-VERSION, DESIGN.sha256).
+     Eine Adresse für alle Sprachen: Deutsch, darunter Englisch (#en). -->
+<title>holzwerkstatt</title>
+<link rel="icon" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/holzwerkstatt.css">
+<link rel="stylesheet" href="assets/komponenten.css">
+<link rel="stylesheet" href="assets/website.css">
+</head>
+<body>
+<header class="hw-seitenkopf">
+  <a href="index.html" aria-label="holzwerkstatt – Startseite">
+    <img class="hw-logo-hell" src="assets/logo/wortmarke-hell.svg" alt="holzwerkstatt">
+    <img class="hw-logo-dunkel" src="assets/logo/wortmarke-dunkel.svg" alt="holzwerkstatt">
+  </a>
+  <nav class="hw-sprachwahl" aria-label="Sprache / Language">
+    <a href="#" aria-current="page" lang="de">Deutsch</a>
+    <a href="#en" hreflang="en" lang="en">English</a>
+  </nav>
+</header>
+
+<div class="hw-leseraster">
+  <nav class="hw-inhaltsleiste" aria-label="Inhalt">
+    <span class="hw-klein">Inhalt</span>
+    <a href="#apps" aria-current="true">Apps</a>
+    <a href="#kontakt">Kontakt</a>
+    <hr>
+    <a href="#en" lang="en">English</a>
+  </nav>
+
+  <main>
+    <h1 class="hw-marken-titel">holzwerkstatt</h1>
+    <p class="hw-unterzeile">Apps für iPhone · Ingenieurbüro für Software</p>
+
+    <h2 id="apps">Apps</h2>
+    <article class="hw-steckbrief hw-karte" id="intervals">
+      <header><h3>Intervals</h3><span class="hw-zweck">Intervall-Timer mit Sprachcoach</span>
+        <span class="hw-eigenschaften"><span class="hw-pille hw-pille--rand"><svg class="" aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg>iPhone</span></span></header>
+      <dl>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#liste"/></svg>Hilfe</dt><dd><a href="intervals/">Hilfe, häufige Fragen und Kontakt</a></dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg>App Store</dt><dd><a href="https://apps.apple.com/app/id1069722641">Laden im App Store</a></dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#schild-haken"/></svg>Datenschutz</dt><dd><a href="privacy.html#intervals">Was Intervals mit deinen Daten macht</a></dd></div>
+      </dl>
+    </article>
+
+    <h2 id="kontakt">Kontakt</h2>
+    <ul class="hw-regeln">
+      <li><b>Fragen und Fehler</b><span>Über <a href="https://github.com/holzwerkstatt/holzwerkstatt.github.io/issues">GitHub Issues</a>. Issues sind öffentlich, bitte schreib dort keine persönlichen Daten.</span></li>
+      <li><b>E-Mail</b><span><a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a></span></li>
+      <li><b>Rechtliches</b><span><a href="impressum.html">Impressum</a> · <a href="privacy.html">Datenschutz</a></span></li>
+    </ul>
+
+    <section class="hw-sprachteil" id="en" lang="en">
+      <h1 class="hw-marken-titel">holzwerkstatt</h1>
+      <p class="hw-unterzeile">Apps for iPhone · Software engineering office</p>
+
+      <h2 id="en-apps">Apps</h2>
+      <article class="hw-steckbrief hw-karte" id="en-intervals">
+      <header><h3>Intervals</h3><span class="hw-zweck">Interval timer with voice coach</span>
+        <span class="hw-eigenschaften"><span class="hw-pille hw-pille--rand"><svg class="" aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg>iPhone</span></span></header>
+      <dl>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#liste"/></svg>Help</dt><dd><a href="intervals/#en">Help, frequent questions and contact</a></dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg>App Store</dt><dd><a href="https://apps.apple.com/app/id1069722641">Download on the App Store</a></dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#schild-haken"/></svg>Privacy</dt><dd><a href="privacy.html#en-intervals">What Intervals does with your data</a></dd></div>
+      </dl>
+    </article>
+
+      <h2 id="en-kontakt">Contact</h2>
+      <ul class="hw-regeln">
+        <li><b>Questions and bugs</b><span>Via <a href="https://github.com/holzwerkstatt/holzwerkstatt.github.io/issues">GitHub Issues</a>. Issues are public, please don't post personal data.</span></li>
+        <li><b>Email</b><span><a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a></span></li>
+        <li><b>Legal</b><span><a href="impressum.html#en">Legal notice</a> · <a href="privacy.html#en">Privacy</a></span></li>
+      </ul>
+    </section>
+  </main>
+</div>
+
+<footer class="hw-seitenfuss">
+  <span><img class="hw-logo-hell" src="assets/logo/monogramm-hell.svg" alt="holzwerkstatt"><img class="hw-logo-dunkel" src="assets/logo/monogramm-dunkel.svg" alt="holzwerkstatt"></span>
+  <span><a href="impressum.html">Impressum</a> · <a href="privacy.html">Datenschutz</a> · <a href="privacy.html#en" lang="en">Privacy</a></span>
+</footer>
+</body>
 </html>
