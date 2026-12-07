@@ -1,58 +1,60 @@
 <!doctype html>
-<html lang="de" class="hw-leseseite">
+<html lang="en" class="hw-leseseite" data-standard="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- Aufbau und Gestaltung: holzwerkstatt/design, plattformen/corporate.md § 6.1 (H-022). Bausteine in assets/ (DESIGN-VERSION, DESIGN.sha256).
-     Eine Adresse für alle Sprachen: Deutsch, darunter Englisch (#en). -->
+<!-- Aufbau und Gestaltung: holzwerkstatt/design, plattformen/corporate.md § 6.1 (H-022, H-023). Bausteine in assets/.
+     Eine Adresse für alle Sprachen, gezeigt wird eine (sprachwahl.js, Standard Englisch, ?lang=de). Ohne Skript beide. -->
 <title>holzwerkstatt</title>
 <link rel="icon" href="assets/logo/favicon.svg">
 <link rel="stylesheet" href="assets/holzwerkstatt.css">
 <link rel="stylesheet" href="assets/komponenten.css">
 <link rel="stylesheet" href="assets/website.css">
+<script src="assets/sprachwahl.js" defer></script>
 </head>
 <body>
 <header class="hw-seitenkopf">
-  <a href="index.html" aria-label="holzwerkstatt – Startseite">
+  <a href="index.html" aria-label="holzwerkstatt">
     <img class="hw-logo-hell" src="assets/logo/wortmarke-hell.svg" alt="holzwerkstatt">
     <img class="hw-logo-dunkel" src="assets/logo/wortmarke-dunkel.svg" alt="holzwerkstatt">
   </a>
-  <nav class="hw-sprachwahl" aria-label="Sprache / Language">
-    <a href="#" aria-current="page" lang="de">Deutsch</a>
-    <a href="#en" hreflang="en" lang="en">English</a>
+  <nav class="hw-sprachwahl" aria-label="Language / Sprache">
+    <a href="?" hreflang="en" lang="en">English</a>
+    <a href="?lang=de" hreflang="de" lang="de">Deutsch</a>
   </nav>
 </header>
 
-<div class="hw-leseraster">
+<div class="hw-leseraster hw-sprache" lang="en" id="en" data-anker="en-">
+  <nav class="hw-inhaltsleiste" aria-label="Contents">
+    <span class="hw-klein">Contents</span>
+    <a href="#en-apps" aria-current="true">Apps</a>
+  </nav>
+  <main>
+    <h1 class="hw-marken-titel"><span class="hw-name">holzwerkstatt</span></h1>
+    <p id="en-apps">Apps for iPhone.</p>
+    <ul class="hw-regeln">
+      <li><b><a href="intervals/#en"><span class="hw-name">Intervals</span></a></b><span><a href="privacy.html#en-intervals">Privacy</a></span></li>
+    </ul>
+  </main>
+</div>
+<div class="hw-leseraster hw-sprache hw-sprachteil" lang="de" id="de" data-anker="">
   <nav class="hw-inhaltsleiste" aria-label="Inhalt">
     <span class="hw-klein">Inhalt</span>
     <a href="#apps" aria-current="true">Apps</a>
-    <hr>
-    <a href="#en" lang="en">English</a>
   </nav>
-
   <main>
     <h1 class="hw-marken-titel"><span class="hw-name">holzwerkstatt</span></h1>
     <p id="apps">Apps für iPhone.</p>
     <ul class="hw-regeln">
-      <li><b><a href="intervals/"><span class="hw-name">Intervals</span></a></b><span><a href="https://apps.apple.com/app/id1069722641">App Store</a> · <a href="privacy.html#intervals">Datenschutz</a></span></li>
+      <li><b><a href="intervals/"><span class="hw-name">Intervals</span></a></b><span><a href="privacy.html#intervals">Datenschutz</a></span></li>
     </ul>
-    <p><a href="privacy.html">Datenschutz</a> · <a href="impressum.html">Impressum</a></p>
-
-    <section class="hw-sprachteil" id="en" lang="en">
-      <h1 class="hw-marken-titel"><span class="hw-name">holzwerkstatt</span></h1>
-      <p>Apps for iPhone.</p>
-      <ul class="hw-regeln">
-      <li><b><a href="intervals/#en"><span class="hw-name">Intervals</span></a></b><span><a href="https://apps.apple.com/app/id1069722641">App Store</a> · <a href="privacy.html#en-intervals">Privacy</a></span></li>
-    </ul>
-      <p><a href="privacy.html#en">Privacy</a> · <a href="impressum.html#en">Legal notice</a></p>
-    </section>
   </main>
 </div>
 
 <footer class="hw-seitenfuss">
   <span><img class="hw-logo-hell" src="assets/logo/monogramm-hell.svg" alt="holzwerkstatt"><img class="hw-logo-dunkel" src="assets/logo/monogramm-dunkel.svg" alt="holzwerkstatt"></span>
-  <span><a href="impressum.html">Impressum</a> · <a href="privacy.html">Datenschutz</a> · <a href="privacy.html#en" lang="en">Privacy</a></span>
+  <span class="hw-sprachtext" lang="en"><a href="impressum.html#en">Legal notice</a> · <a href="privacy.html#en">Privacy</a></span>
+  <span class="hw-sprachtext" lang="de"><a href="impressum.html">Impressum</a> · <a href="privacy.html">Datenschutz</a></span>
 </footer>
 </body>
 </html>

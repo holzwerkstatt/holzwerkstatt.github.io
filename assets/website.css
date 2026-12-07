@@ -1,7 +1,7 @@
 /* Holzwerkstatt – Bausteine für Leseseiten der Website (Datenschutz, Impressum, Support, Produktseiten).
    Nur Rollen-Variablen aus holzwerkstatt.css, zusammen mit komponenten.css einbinden. Regeln: plattformen/corporate.md § 6.
    Aufbau: <html class="hw-leseseite"> · .hw-seitenkopf · .hw-leseraster (.hw-inhaltsleiste + main) · .hw-seitenfuss
-   Eine Adresse je Seite: alle Sprachen untereinander (.hw-sprachteil), Sprachwahl nur auf der Hauptseite (H-022).
+   Eine Adresse je Seite, je Sprache ein Block .hw-sprache, sprachwahl.js zeigt eine (H-023); ohne Skript alle untereinander.
    Schrift in festen rem-Rollen: folgt der Schriftgröße des Nutzers, nie der Fensterbreite. */
 
 .hw-leseseite { background: var(--hw-hintergrund); }
@@ -40,7 +40,8 @@
 .hw-sprunglink { font: var(--hw-schrift-zeilentitel); color: var(--hw-akzent-text); text-decoration: none; }
 
 /* Weitere Sprache auf derselben Seite: deutlich getrennt, eigene Anker (#en, #en-intervals …) */
-.hw-sprachteil { margin-top: var(--hw-abstand-xxxl); padding-top: var(--hw-abstand-xl); border-top: 1px solid var(--hw-linie); }
+.hw-sprachteil { margin-top: var(--hw-abstand-xxxl); border-top: 1px solid var(--hw-linie); }
+.hw-sprachteil:not(.hw-leseraster) { padding-top: var(--hw-abstand-xl); }
 
 /* Raster: Inhaltsverzeichnis links (läuft mit), Textspalte rechts */
 .hw-leseraster {
@@ -117,3 +118,8 @@
 .hw-leseseite a { hyphens: manual; -webkit-hyphens: manual; }
 /* Namen (Firma, Apps) werden nie getrennt: <span class="hw-name">holzwerkstatt</span> */
 .hw-name { hyphens: none; -webkit-hyphens: none; white-space: nowrap; }
+
+/* Sprachwahl (sprachwahl.js): mit Skript ist nur die gewählte Sprache sichtbar, die Trennlinie entfällt */
+.hw-sprache[hidden], .hw-sprachtext[hidden] { display: none; }
+[data-sprache] .hw-sprachteil { margin-top: 0; border-top: 0; }
+[data-sprache] .hw-sprachteil:not(.hw-leseraster) { padding-top: 0; }
