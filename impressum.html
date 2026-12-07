@@ -1,33 +1,79 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>holzwerkstatt – Impressum / Legal notice</title><link rel="stylesheet" href="style.css">
-<h1>Impressum</h1>
-<p class="lang">Deutsch · <a href="#en">English</a></p>
+<!doctype html>
+<html lang="en" class="hw-leseseite" data-standard="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aufbau und Gestaltung: holzwerkstatt/design, plattformen/corporate.md § 6.1 (H-022, H-023). Bausteine in assets/.
+     Eine Adresse für alle Sprachen, gezeigt wird eine (sprachwahl.js, Standard Englisch, ?lang=de). Ohne Skript beide. -->
+<title>holzwerkstatt – Legal notice / Impressum</title>
+<link rel="icon" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/holzwerkstatt.css">
+<link rel="stylesheet" href="assets/komponenten.css">
+<link rel="stylesheet" href="assets/website.css">
+<script src="assets/sprachwahl.js" defer></script>
+</head>
+<body>
+<header class="hw-seitenkopf">
+  <a href="index.html" aria-label="holzwerkstatt">
+    <img class="hw-logo-hell" src="assets/logo/wortmarke-hell.svg" alt="holzwerkstatt">
+    <img class="hw-logo-dunkel" src="assets/logo/wortmarke-dunkel.svg" alt="holzwerkstatt">
+  </a>
+  <nav class="hw-sprachwahl" aria-label="Language / Sprache">
+    <a href="?" hreflang="en" lang="en">English</a>
+    <a href="?lang=de" hreflang="de" lang="de">Deutsch</a>
+  </nav>
+</header>
 
-<h2>Angaben gemäß § 5 DDG</h2>
-<p>holzwerkstatt – Ingenieurbüro für Software<br>
-Inhaber: Rolf Theisinger<br>
-c/o Block Services<br>
-Stuttgarter Str. 106<br>
-70736 Fellbach<br>
-Deutschland</p>
+<div class="hw-leseraster hw-sprache" lang="en" id="en" data-anker="en-">
+  <nav class="hw-inhaltsleiste" aria-label="Contents">
+    <span class="hw-klein">Contents</span>
+    <a href="#en" aria-current="true">Legal notice</a>
+  </nav>
+  <main>
+    <h1 class="hw-marken-titel">Legal notice</h1>
+    <p><span class="hw-name">holzwerkstatt</span><br>
+    Owner: Rolf Theisinger<br>
+    c/o Block Services<br>
+    Stuttgarter Str. 106<br>
+    70736 Fellbach<br>
+    Germany</p>
+    <p>Email: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a></p>
+    <p>We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.</p>
+    <p><a href="privacy.html#en">Privacy</a></p>
+  </main>
+</div>
+<div class="hw-leseraster hw-sprache hw-sprachteil" lang="de" id="de" data-anker="">
+  <nav class="hw-inhaltsleiste" aria-label="Inhalt">
+    <span class="hw-klein">Inhalt</span>
+    <a href="#angaben" aria-current="true">Angaben gemäß § 5 DDG</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="#streit">Verbraucherstreitbeilegung</a>
+  </nav>
+  <main>
+    <h1 class="hw-marken-titel">Impressum</h1>
 
-<h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a></p>
+    <h2 id="angaben">Angaben gemäß § 5 DDG</h2>
+    <p><span class="hw-name">holzwerkstatt</span><br>
+    Inhaber: Rolf Theisinger<br>
+    c/o Block Services<br>
+    Stuttgarter Str. 106<br>
+    70736 Fellbach<br>
+    Deutschland</p>
 
-<h2>Verbraucherstreitbeilegung</h2>
-<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+    <h2 id="kontakt">Kontakt</h2>
+    <p>E-Mail: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a></p>
 
-<p><a href="privacy.html">Datenschutz</a></p>
+    <h2 id="streit">Verbraucherstreitbeilegung</h2>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
-<hr>
-<h1 id="en">Legal notice</h1>
-<p>holzwerkstatt – Ingenieurbüro für Software (software engineering office)<br>
-Owner: Rolf Theisinger<br>
-c/o Block Services<br>
-Stuttgarter Str. 106<br>
-70736 Fellbach<br>
-Germany</p>
-<p>Email: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a></p>
-<p>We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board.</p>
-<p><a href="privacy.html#en">Privacy</a></p>
+    <p><a href="privacy.html">Datenschutz</a></p>
+  </main>
+</div>
+
+<footer class="hw-seitenfuss">
+  <span><img class="hw-logo-hell" src="assets/logo/monogramm-hell.svg" alt="holzwerkstatt"><img class="hw-logo-dunkel" src="assets/logo/monogramm-dunkel.svg" alt="holzwerkstatt"></span>
+  <span class="hw-sprachtext" lang="en"><a href="impressum.html#en">Legal notice</a> · <a href="privacy.html#en">Privacy</a></span>
+  <span class="hw-sprachtext" lang="de"><a href="impressum.html">Impressum</a> · <a href="privacy.html">Datenschutz</a></span>
+</footer>
+</body>
 </html>

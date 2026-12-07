@@ -1,0 +1,124 @@
+/* Holzwerkstatt – Referenz-Bausteine für Web-Anwendungen. Nur Rollen-Variablen aus holzwerkstatt.css.
+   Klassen mit Präfix hw-, damit sie nicht mit App-Code kollidieren. */
+
+.hw {
+  font: var(--hw-schrift-text);
+  color: var(--hw-text);
+  background: var(--hw-hintergrund);
+  -webkit-font-smoothing: antialiased;
+}
+.hw *, .hw *::before, .hw *::after { box-sizing: border-box; }
+.hw :focus-visible { outline: 2px solid var(--hw-fokus); outline-offset: 2px; border-radius: var(--hw-radius-s); }
+.hw ::selection { background: var(--hw-auswahl-stark); }
+
+/* Schrift – Markenschrift nur für Marke, Produktnamen, große Überschriften */
+.hw-marke { font-family: var(--hw-familie-marke); font-weight: 700; letter-spacing: -0.01em; }
+.hw-seitentitel { font: var(--hw-schrift-seitentitel); letter-spacing: var(--hw-schrift-seitentitel-laufweite); margin: 0; }
+.hw-titel { font: var(--hw-schrift-titel); margin: 0; }
+.hw-zeilentitel { font: var(--hw-schrift-zeilentitel); }
+.hw-meta { font: var(--hw-schrift-meta); color: var(--hw-text-gedaempft); }
+.hw-klein { font: var(--hw-schrift-klein); letter-spacing: var(--hw-schrift-klein-laufweite); color: var(--hw-text-gedaempft); }
+.hw-zahl { font-variant-numeric: tabular-nums; }
+.hw-mono { font-family: var(--hw-familie-mono); font-size: 0.9em; }
+
+/* Knöpfe: höchstens ein primärer je Bereich */
+.hw-knopf {
+  display: inline-flex; align-items: center; gap: var(--hw-abstand-s);
+  min-height: var(--hw-groesse-ziel-zeiger); padding: 0 var(--hw-abstand-m);
+  font: var(--hw-schrift-zeilentitel); color: var(--hw-text);
+  background: var(--hw-flaeche-erhoeht); border: 1px solid var(--hw-linie);
+  border-radius: var(--hw-radius-s); box-shadow: var(--hw-schatten-1); cursor: pointer;
+  transition: background var(--hw-dauer-schnell) var(--hw-kurve-standard), border-color var(--hw-dauer-schnell);
+}
+.hw-knopf:hover { background: var(--hw-element-hover); border-color: var(--hw-linie-stark); }
+.hw-knopf:active { background: var(--hw-element-aktiv); }
+.hw-knopf--primaer { background: var(--hw-akzent); border-color: var(--hw-akzent); color: var(--hw-auf-akzent); }
+.hw-knopf--primaer:hover { background: var(--hw-akzent-hover); border-color: var(--hw-akzent-hover); }
+.hw-knopf--still { background: none; border-color: transparent; box-shadow: none; }
+.hw-knopf--still:hover { background: var(--hw-element-hover); border-color: transparent; }
+.hw-knopf--gefahr { color: var(--hw-fehler); }
+.hw-knopf kbd, .hw-kbd {
+  font: var(--hw-schrift-klein); color: inherit; opacity: 0.75;
+  border: 1px solid color-mix(in oklab, currentColor 30%, transparent); border-radius: 4px; padding: 0 5px; line-height: 16px;
+}
+
+/* Eingabe */
+.hw-feld {
+  width: 100%; min-height: var(--hw-groesse-ziel-zeiger); padding: 0 var(--hw-abstand-m);
+  font: var(--hw-schrift-text); color: var(--hw-text); background: var(--hw-flaeche-erhoeht);
+  border: 1px solid var(--hw-linie); border-radius: var(--hw-radius-s);
+  transition: border-color var(--hw-dauer-schnell), box-shadow var(--hw-dauer-schnell);
+}
+.hw-feld::placeholder { color: var(--hw-text-gedaempft); }
+.hw-feld:hover { border-color: var(--hw-linie-stark); }
+.hw-feld:focus { outline: none; border-color: var(--hw-fokus); box-shadow: 0 0 0 3px color-mix(in oklab, var(--hw-fokus) 22%, transparent); }
+.hw-label { display: flex; flex-direction: column; gap: var(--hw-abstand-xs); font: var(--hw-schrift-meta); color: var(--hw-text-gedaempft); }
+
+/* Karte */
+.hw-karte {
+  background: var(--hw-flaeche-erhoeht); border: 1px solid var(--hw-linie-dezent);
+  border-radius: var(--hw-radius-m); box-shadow: var(--hw-schatten-1); padding: var(--hw-abstand-l);
+}
+
+/* Status-Pille: Farbe nie allein – immer mit Symbol und Text */
+.hw-pille {
+  display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px 2px 6px;
+  font: var(--hw-schrift-klein); border-radius: var(--hw-radius-rund); white-space: nowrap;
+  background: var(--hw-element); color: var(--hw-text-gedaempft);
+}
+.hw-pille svg { width: 12px; height: 12px; flex: none; }
+.hw-pille--erfolg { background: var(--hw-erfolg-flaeche); color: var(--hw-erfolg); }
+.hw-pille--warnung { background: var(--hw-warnung-flaeche); color: var(--hw-warnung); }
+.hw-pille--fehler { background: var(--hw-fehler-flaeche); color: var(--hw-fehler); }
+.hw-pille--info { background: var(--hw-info-flaeche); color: var(--hw-info); }
+.hw-pille--akzent { background: var(--hw-akzent-flaeche); color: var(--hw-akzent-text); }
+.hw-pille--messing { background: var(--hw-messing-flaeche); color: var(--hw-messing); }
+
+/* Liste (dicht, Arbeitswerkzeug): keine Linien zwischen Zeilen, Gruppen mit Kopf */
+.hw-gruppe {
+  display: flex; align-items: center; gap: var(--hw-abstand-s); height: 32px; padding: 0 var(--hw-abstand-l);
+  font: var(--hw-schrift-meta); font-weight: 500; color: var(--hw-text);
+  background: var(--hw-flaeche); border-block: 1px solid var(--hw-linie-dezent);
+}
+.hw-gruppe .hw-zahl { color: var(--hw-text-gedaempft); }
+.hw-zeile {
+  display: flex; align-items: center; gap: var(--hw-abstand-m); height: var(--hw-groesse-zeile-dicht);
+  padding: 0 var(--hw-abstand-l); border-radius: 0; cursor: default;
+  transition: background var(--hw-dauer-schnell);
+}
+.hw-zeile:hover { background: var(--hw-element); }
+.hw-zeile[aria-selected="true"] { background: var(--hw-auswahl); }
+.hw-zeile .hw-schluessel { width: 64px; font: var(--hw-schrift-meta); color: var(--hw-text-gedaempft); font-variant-numeric: tabular-nums; }
+.hw-zeile .hw-titelzelle { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Avatar: Fläche in einer Diagrammfarbe, Schrift aus der passenden auf-Rolle (je Modus weiß oder dunkel) */
+.hw-avatar {
+  display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; flex: none;
+  font: 600 10px/1 var(--hw-familie-ui); color: var(--hw-diagramm-auf-2); background: var(--hw-diagramm-2);
+}
+.hw-avatar--1 { color: var(--hw-diagramm-auf-1); background: var(--hw-diagramm-1); }
+.hw-avatar--2 { color: var(--hw-diagramm-auf-2); background: var(--hw-diagramm-2); }
+.hw-avatar--3 { color: var(--hw-diagramm-auf-3); background: var(--hw-diagramm-3); }
+.hw-avatar--4 { color: var(--hw-diagramm-auf-4); background: var(--hw-diagramm-4); }
+.hw-avatar--5 { color: var(--hw-diagramm-auf-5); background: var(--hw-diagramm-5); }
+.hw-avatar--akzent { color: var(--hw-auf-akzent); background: var(--hw-akzent); border-radius: var(--hw-radius-s); }
+
+/* Hinweis mit Rückgängig */
+.hw-hinweis {
+  display: inline-flex; align-items: center; gap: var(--hw-abstand-m); padding: 8px 8px 8px 14px;
+  font: var(--hw-schrift-zeilentitel); color: var(--hw-hintergrund); background: var(--hw-text);
+  border-radius: var(--hw-radius-m); box-shadow: var(--hw-schatten-3);
+}
+.hw-hinweis button {
+  font: inherit; color: inherit; background: color-mix(in oklab, var(--hw-hintergrund) 14%, transparent);
+  border: 0; border-radius: var(--hw-radius-s); padding: 4px 10px; cursor: pointer;
+}
+
+/* Bereichsüberschrift klein */
+.hw-abschnitt { font: var(--hw-schrift-klein); color: var(--hw-text-gedaempft); margin: 0 0 var(--hw-abstand-s); }
+
+/* Symbol aus dem Set (symbole.svg): 16 px, Linie 1,5, Farbe vom Text */
+.hw-symbol { width: var(--hw-groesse-symbol-inline); height: var(--hw-groesse-symbol-inline); flex: none; color: inherit; }
+
+/* Pille mit Rand: Eigenschaft statt Zustand (z. B. Speicherort) – ruhig, ohne Fläche */
+.hw-pille--rand { background: none; box-shadow: inset 0 0 0 1px var(--hw-linie); color: var(--hw-text-gedaempft); }

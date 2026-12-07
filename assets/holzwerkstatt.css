@@ -1,0 +1,231 @@
+/* Holzwerkstatt Design-Tokens – ERZEUGT von generatoren/bauen.mjs, nicht von Hand ändern.
+   Markenschrift JetBrains Mono (SIL OFL 1.1, Lizenz: schrift/OFL.txt) – nur für Marke, Überschriften, Produktnamen. */
+@font-face { font-family: "JetBrains Mono"; font-weight: 700; font-display: swap; src: url("schrift/JetBrainsMono-Bold.ttf") format("truetype"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 800; font-display: swap; src: url("schrift/JetBrainsMono-ExtraBold.ttf") format("truetype"); }
+/*
+   Modus: folgt dem System; erzwingen mit data-modus="hell|dunkel" an <html> oder einem Bereich. */
+:root, [data-modus="hell"] {
+  color-scheme: light;
+  --hw-hintergrund: #FDFCFB;
+  --hw-flaeche: #F8F7F6;
+  --hw-flaeche-erhoeht: #FFFFFF;
+  --hw-element: #F1EFEC;
+  --hw-element-hover: #EBE8E4;
+  --hw-element-aktiv: #E3DFDA;
+  --hw-auswahl: #D6EFE4;
+  --hw-auswahl-stark: #C9E9DB;
+  --hw-linie-dezent: #DAD5D0;
+  --hw-linie: #CCC6BF;
+  --hw-linie-stark: #B2ABA3;
+  --hw-text: #26221E;
+  --hw-text-gedaempft: #696259;
+  --hw-akzent: #006249;
+  --hw-akzent-hover: #00553F;
+  --hw-auf-akzent: #FFFFFF;
+  --hw-akzent-text: #26735A;
+  --hw-akzent-flaeche: #E2F5ED;
+  --hw-messing: #7E5D17;
+  --hw-messing-voll: #C89D48;
+  --hw-auf-messing: #1A1714;
+  --hw-messing-flaeche: #F8EEDE;
+  --hw-fokus: #006249;
+  --hw-erfolg: #4C701B;
+  --hw-erfolg-flaeche: #E9F4DF;
+  --hw-erfolg-voll: #548100;
+  --hw-warnung: #9C4700;
+  --hw-warnung-flaeche: #FFEBE0;
+  --hw-warnung-voll: #F67F2F;
+  --hw-fehler: #A63933;
+  --hw-fehler-flaeche: #FFEAE7;
+  --hw-fehler-voll: #C52C2A;
+  --hw-auf-fehler: #FFFFFF;
+  --hw-info: #3162AA;
+  --hw-info-flaeche: #E6F0FF;
+  --hw-info-voll: #1C65C8;
+  --hw-diagramm-1: #00967C;
+  --hw-diagramm-2: #7347AF;
+  --hw-diagramm-3: #B38C15;
+  --hw-diagramm-4: #2171CC;
+  --hw-diagramm-5: #D36A96;
+  --hw-diagramm-auf-1: #1A1714;
+  --hw-diagramm-auf-2: #FFFFFF;
+  --hw-diagramm-auf-3: #1A1714;
+  --hw-diagramm-auf-4: #FFFFFF;
+  --hw-diagramm-auf-5: #1A1714;
+  --hw-diagramm-andere: #B2ABA3;
+  --hw-diagramm-raster: #DAD5D0;
+  --hw-schatten-1: 0 1px 2px rgb(14 42 34 / 0.06), 0 1px 1px rgb(14 42 34 / 0.04);
+  --hw-schatten-2: 0 4px 12px rgb(14 42 34 / 0.08), 0 1px 3px rgb(14 42 34 / 0.06);
+  --hw-schatten-3: 0 16px 40px rgb(14 42 34 / 0.14), 0 2px 6px rgb(14 42 34 / 0.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-modus="hell"])) {
+    color-scheme: dark;
+    --hw-hintergrund: #121110;
+    --hw-flaeche: #181615;
+    --hw-flaeche-erhoeht: #21201D;
+    --hw-element: #21201D;
+    --hw-element-hover: #292724;
+    --hw-element-aktiv: #302E2A;
+    --hw-auswahl: #182C24;
+    --hw-auswahl-stark: #1B342B;
+    --hw-linie-dezent: #3B3834;
+    --hw-linie: #4A4641;
+    --hw-linie-stark: #615C55;
+    --hw-text: #EFECE8;
+    --hw-text-gedaempft: #C0B9B1;
+    --hw-akzent: #60D3AC;
+    --hw-akzent-hover: #6EE0B8;
+    --hw-auf-akzent: #1A1714;
+    --hw-akzent-text: #8EC9B2;
+    --hw-akzent-flaeche: #14241E;
+    --hw-messing: #D3B681;
+    --hw-messing-voll: #E1B767;
+    --hw-auf-messing: #1A1714;
+    --hw-messing-flaeche: #261F11;
+    --hw-fokus: #60D3AC;
+    --hw-erfolg: #A6C884;
+    --hw-erfolg-flaeche: #1B2312;
+    --hw-erfolg-voll: #86BF3C;
+    --hw-warnung: #F5A578;
+    --hw-warnung-flaeche: #2F1A0F;
+    --hw-warnung-voll: #F98942;
+    --hw-fehler: #FE9C91;
+    --hw-fehler-flaeche: #311815;
+    --hw-fehler-voll: #E95048;
+    --hw-auf-fehler: #1A1714;
+    --hw-info: #90BCFE;
+    --hw-info-flaeche: #152031;
+    --hw-info-voll: #5492EC;
+    --hw-diagramm-1: #009D82;
+    --hw-diagramm-2: #9C72DE;
+    --hw-diagramm-3: #B38C15;
+    --hw-diagramm-4: #408DEA;
+    --hw-diagramm-5: #CC6490;
+    --hw-diagramm-auf-1: #1A1714;
+    --hw-diagramm-auf-2: #1A1714;
+    --hw-diagramm-auf-3: #1A1714;
+    --hw-diagramm-auf-4: #1A1714;
+    --hw-diagramm-auf-5: #1A1714;
+    --hw-diagramm-andere: #615C55;
+    --hw-diagramm-raster: #3B3834;
+    --hw-schatten-1: 0 1px 2px rgb(0 0 0 / 0.4);
+    --hw-schatten-2: 0 4px 12px rgb(0 0 0 / 0.45), 0 0 0 1px rgb(255 255 255 / 0.04);
+    --hw-schatten-3: 0 16px 40px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(255 255 255 / 0.06);
+  }
+}
+[data-modus="dunkel"] {
+  color-scheme: dark;
+  --hw-hintergrund: #121110;
+  --hw-flaeche: #181615;
+  --hw-flaeche-erhoeht: #21201D;
+  --hw-element: #21201D;
+  --hw-element-hover: #292724;
+  --hw-element-aktiv: #302E2A;
+  --hw-auswahl: #182C24;
+  --hw-auswahl-stark: #1B342B;
+  --hw-linie-dezent: #3B3834;
+  --hw-linie: #4A4641;
+  --hw-linie-stark: #615C55;
+  --hw-text: #EFECE8;
+  --hw-text-gedaempft: #C0B9B1;
+  --hw-akzent: #60D3AC;
+  --hw-akzent-hover: #6EE0B8;
+  --hw-auf-akzent: #1A1714;
+  --hw-akzent-text: #8EC9B2;
+  --hw-akzent-flaeche: #14241E;
+  --hw-messing: #D3B681;
+  --hw-messing-voll: #E1B767;
+  --hw-auf-messing: #1A1714;
+  --hw-messing-flaeche: #261F11;
+  --hw-fokus: #60D3AC;
+  --hw-erfolg: #A6C884;
+  --hw-erfolg-flaeche: #1B2312;
+  --hw-erfolg-voll: #86BF3C;
+  --hw-warnung: #F5A578;
+  --hw-warnung-flaeche: #2F1A0F;
+  --hw-warnung-voll: #F98942;
+  --hw-fehler: #FE9C91;
+  --hw-fehler-flaeche: #311815;
+  --hw-fehler-voll: #E95048;
+  --hw-auf-fehler: #1A1714;
+  --hw-info: #90BCFE;
+  --hw-info-flaeche: #152031;
+  --hw-info-voll: #5492EC;
+  --hw-diagramm-1: #009D82;
+  --hw-diagramm-2: #9C72DE;
+  --hw-diagramm-3: #B38C15;
+  --hw-diagramm-4: #408DEA;
+  --hw-diagramm-5: #CC6490;
+  --hw-diagramm-auf-1: #1A1714;
+  --hw-diagramm-auf-2: #1A1714;
+  --hw-diagramm-auf-3: #1A1714;
+  --hw-diagramm-auf-4: #1A1714;
+  --hw-diagramm-auf-5: #1A1714;
+  --hw-diagramm-andere: #615C55;
+  --hw-diagramm-raster: #3B3834;
+  --hw-schatten-1: 0 1px 2px rgb(0 0 0 / 0.4);
+  --hw-schatten-2: 0 4px 12px rgb(0 0 0 / 0.45), 0 0 0 1px rgb(255 255 255 / 0.04);
+  --hw-schatten-3: 0 16px 40px rgb(0 0 0 / 0.55), 0 0 0 1px rgb(255 255 255 / 0.06);
+}
+/* Erhöhter Kontrast (Systemeinstellung): gedämpfter Text wird voller Text, Linien kräftiger */
+@media (prefers-contrast: more) {
+  :root, [data-modus] {
+    --hw-text-gedaempft: var(--hw-text);
+    --hw-linie: var(--hw-linie-stark);
+    --hw-linie-dezent: var(--hw-linie-stark);
+  }
+}
+:root {
+  --hw-familie-ui: ui-sans-serif, "system-ui", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, "sans-serif", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji";
+  --hw-familie-marke: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --hw-familie-mono: ui-monospace, SFMono-Regular, "SF Mono", "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
+  --hw-schrift-marke-titel: 700 2rem/1.15 var(--hw-familie-marke);
+  --hw-schrift-marke-titel-laufweite: -0.04rem;
+  --hw-schrift-lesetext: 400 1.0625rem/1.6 var(--hw-familie-ui);
+  --hw-schrift-lesetext-laufweite: 0rem;
+  --hw-schrift-lesezeile: 400 0.9375rem/1.5 var(--hw-familie-ui);
+  --hw-schrift-lesezeile-laufweite: 0rem;
+  --hw-schrift-seitentitel: 600 1.25rem/1.3 var(--hw-familie-ui);
+  --hw-schrift-seitentitel-laufweite: -0.01rem;
+  --hw-schrift-titel: 600 0.9375rem/1.35 var(--hw-familie-ui);
+  --hw-schrift-titel-laufweite: 0rem;
+  --hw-schrift-zeilentitel: 500 0.875rem/1.4 var(--hw-familie-ui);
+  --hw-schrift-zeilentitel-laufweite: 0rem;
+  --hw-schrift-text: 400 0.875rem/1.5 var(--hw-familie-ui);
+  --hw-schrift-text-laufweite: 0rem;
+  --hw-schrift-meta: 400 0.8125rem/1.4 var(--hw-familie-ui);
+  --hw-schrift-meta-laufweite: 0rem;
+  --hw-schrift-klein: 500 0.75rem/1.35 var(--hw-familie-ui);
+  --hw-schrift-klein-laufweite: 0.01rem;
+  --hw-abstand-xs: 4px;
+  --hw-abstand-s: 8px;
+  --hw-abstand-m: 12px;
+  --hw-abstand-l: 16px;
+  --hw-abstand-xl: 24px;
+  --hw-abstand-xxl: 32px;
+  --hw-abstand-xxxl: 48px;
+  --hw-radius-s: 6px;
+  --hw-radius-m: 12px;
+  --hw-radius-l: 16px;
+  --hw-radius-rund: 999px;
+  --hw-groesse-ziel-min: 44px;
+  --hw-groesse-ziel-zeiger: 28px;
+  --hw-groesse-symbol-inline: 16px;
+  --hw-groesse-symbol-liste: 44px;
+  --hw-groesse-zeile-dicht: 36px;
+  --hw-groesse-zeile: 44px;
+  --hw-groesse-symbol-flaeche: 32px;
+  --hw-groesse-lese-spalte: 680px;
+  --hw-groesse-inhaltsleiste: 180px;
+  --hw-groesse-seite-max: 1040px;
+  --hw-dauer-schnell: 120ms;
+  --hw-dauer-normal: 200ms;
+  --hw-dauer-langsam: 320ms;
+  --hw-kurve-standard: cubic-bezier(0.2, 0, 0, 1);
+  --hw-kurve-hinein: cubic-bezier(0.3, 0, 1, 1);
+}
+/* Reduzierte Bewegung (Systemeinstellung): keine Animationen */
+@media (prefers-reduced-motion: reduce) {
+  :root { --hw-dauer-schnell: 0ms; --hw-dauer-normal: 0ms; --hw-dauer-langsam: 0ms; }
+}
