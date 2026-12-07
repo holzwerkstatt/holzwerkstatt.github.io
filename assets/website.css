@@ -6,7 +6,7 @@
 
 .hw-leseseite { background: var(--hw-hintergrund); }
 .hw-leseseite body {
-  margin: 0; color: var(--hw-text); font: var(--hw-schrift-lesetext);
+  margin: 0; color: var(--hw-text); font: var(--hw-schrift-lesetext); overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 .hw-leseseite *, .hw-leseseite *::before, .hw-leseseite *::after { box-sizing: border-box; }
