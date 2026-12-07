@@ -106,3 +106,14 @@
   .hw-zusagen { grid-template-columns: minmax(0, 1fr); }
   .hw-steckbrief dl > div, .hw-regeln li { grid-template-columns: minmax(0, 1fr); gap: calc(var(--hw-abstand-xs) / 2); }
 }
+
+/* Satz (corporate.md § 6.1): Silbentrennung nach lang-Attribut nur im Fließtext und in Aussagen, Absätze ohne
+   einzelnes Wort in der letzten Zeile, Überschriften ausgewogen. Browser ohne Unterstützung setzen wie bisher. */
+.hw-leseseite { font-kerning: normal; }
+.hw-leseseite main p, .hw-leseseite main dd, .hw-regeln span, .hw-zusagen span:not(.hw-symbol-flaeche) {
+  hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 7 3 3; text-wrap: pretty;
+}
+.hw-leseseite h1, .hw-leseseite h2, .hw-leseseite h3, .hw-regeln b, .hw-steckbrief dt { text-wrap: balance; hyphens: manual; }
+.hw-leseseite a { hyphens: manual; -webkit-hyphens: manual; }
+/* Namen (Firma, Apps) werden nie getrennt: <span class="hw-name">holzwerkstatt</span> */
+.hw-name { hyphens: none; -webkit-hyphens: none; white-space: nowrap; }
