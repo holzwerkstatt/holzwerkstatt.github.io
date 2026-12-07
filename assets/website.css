@@ -1,0 +1,108 @@
+/* Holzwerkstatt – Bausteine für Leseseiten der Website (Datenschutz, Impressum, Support, Produktseiten).
+   Nur Rollen-Variablen aus holzwerkstatt.css, zusammen mit komponenten.css einbinden. Regeln: plattformen/corporate.md § 6.
+   Aufbau: <html class="hw-leseseite"> · .hw-seitenkopf · .hw-leseraster (.hw-inhaltsleiste + main) · .hw-seitenfuss
+   Eine Adresse je Seite: alle Sprachen untereinander (.hw-sprachteil), Sprachwahl nur auf der Hauptseite (H-022).
+   Schrift in festen rem-Rollen: folgt der Schriftgröße des Nutzers, nie der Fensterbreite. */
+
+.hw-leseseite { background: var(--hw-hintergrund); }
+.hw-leseseite body {
+  margin: 0; color: var(--hw-text); font: var(--hw-schrift-lesetext);
+  -webkit-font-smoothing: antialiased;
+}
+.hw-leseseite *, .hw-leseseite *::before, .hw-leseseite *::after { box-sizing: border-box; }
+.hw-leseseite a { color: var(--hw-akzent-text); text-underline-offset: 0.2em; }
+.hw-leseseite :focus-visible { outline: 2px solid var(--hw-fokus); outline-offset: 2px; border-radius: var(--hw-radius-s); }
+.hw-leseseite ::selection { background: var(--hw-auswahl-stark); }
+.hw-leseseite h2 { font: var(--hw-schrift-seitentitel); letter-spacing: var(--hw-schrift-seitentitel-laufweite); margin: var(--hw-abstand-xxl) 0 var(--hw-abstand-m); scroll-margin-top: var(--hw-abstand-l); }
+.hw-leseseite main p { margin: 0 0 var(--hw-abstand-m); }
+.hw-leseseite [id] { scroll-margin-top: var(--hw-abstand-l); }
+
+/* Logo je Modus: beide Fassungen einbinden, die passende wird gezeigt (marke/logo/*-hell|dunkel.svg) */
+.hw-logo-hell { display: block; }
+.hw-logo-dunkel { display: none; }
+[data-modus="dunkel"] .hw-logo-hell { display: none; }
+[data-modus="dunkel"] .hw-logo-dunkel { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-modus="hell"])) .hw-logo-hell { display: none; }
+  :root:where(:not([data-modus="hell"])) .hw-logo-dunkel { display: block; }
+}
+
+/* Kopf: Wortmarke links, rechts Sprachwahl (Hauptseite) oder Sprunglink zur nächsten Sprache (Leseseite) – sonst nichts */
+.hw-seitenkopf {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--hw-abstand-l);
+  max-width: var(--hw-groesse-seite-max); margin: 0 auto; padding: var(--hw-abstand-l);
+  border-bottom: 1px solid var(--hw-linie-dezent);
+}
+.hw-seitenkopf img { height: calc(var(--hw-abstand-l) + var(--hw-abstand-xs) / 2); }
+.hw-sprachwahl { display: flex; padding: calc(var(--hw-abstand-xs) / 2); background: var(--hw-element); border-radius: var(--hw-radius-s); font: var(--hw-schrift-zeilentitel); }
+.hw-sprachwahl a { padding: calc(var(--hw-abstand-xs) / 2) var(--hw-abstand-m); border-radius: var(--hw-radius-s); color: var(--hw-text-gedaempft); text-decoration: none; }
+.hw-sprachwahl a[aria-current] { background: var(--hw-flaeche-erhoeht); color: var(--hw-text); box-shadow: var(--hw-schatten-1); }
+.hw-sprunglink { font: var(--hw-schrift-zeilentitel); color: var(--hw-akzent-text); text-decoration: none; }
+
+/* Weitere Sprache auf derselben Seite: deutlich getrennt, eigene Anker (#en, #en-intervals …) */
+.hw-sprachteil { margin-top: var(--hw-abstand-xxxl); padding-top: var(--hw-abstand-xl); border-top: 1px solid var(--hw-linie); }
+
+/* Raster: Inhaltsverzeichnis links (läuft mit), Textspalte rechts */
+.hw-leseraster {
+  display: grid; grid-template-columns: var(--hw-groesse-inhaltsleiste) minmax(0, var(--hw-groesse-lese-spalte));
+  gap: var(--hw-abstand-xxl); justify-content: center;
+  max-width: var(--hw-groesse-seite-max); margin: 0 auto; padding: var(--hw-abstand-xxl) var(--hw-abstand-l) var(--hw-abstand-xxxl);
+}
+.hw-inhaltsleiste { position: sticky; top: var(--hw-abstand-l); align-self: start; display: flex; flex-direction: column; gap: calc(var(--hw-abstand-xs) / 2); font: var(--hw-schrift-meta); }
+.hw-inhaltsleiste .hw-klein { padding: 0 var(--hw-abstand-s) var(--hw-abstand-xs); }
+.hw-inhaltsleiste a { padding: var(--hw-abstand-xs) var(--hw-abstand-s); border-radius: var(--hw-radius-s); color: var(--hw-text-gedaempft); text-decoration: none; }
+.hw-inhaltsleiste a:hover { background: var(--hw-element-hover); color: var(--hw-text); }
+.hw-inhaltsleiste a[aria-current] { background: var(--hw-auswahl); color: var(--hw-text); }
+.hw-inhaltsleiste hr { width: auto; border: 0; border-top: 1px solid var(--hw-linie-dezent); margin: var(--hw-abstand-s); }
+
+/* Titel der Seite in der Markenschrift mit Cursor in Messing (wie die Wortmarke), darunter Geltung und Stand */
+.hw-marken-titel { font: var(--hw-schrift-marke-titel); letter-spacing: var(--hw-schrift-marke-titel-laufweite); margin: 0 0 var(--hw-abstand-s); }
+.hw-marken-titel::after { content: "_"; color: var(--hw-messing-voll); }
+.hw-unterzeile { font: var(--hw-schrift-meta); color: var(--hw-text-gedaempft); margin: 0 0 var(--hw-abstand-xl); }
+
+/* Zusagen: das Wichtigste in höchstens vier Sätzen, je mit Symbol */
+.hw-zusagen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--hw-abstand-m); margin: 0; padding: 0; list-style: none; }
+.hw-zusagen li { display: flex; gap: var(--hw-abstand-m); }
+.hw-zusagen .hw-symbol-flaeche {
+  display: grid; place-items: center; flex: none; width: var(--hw-groesse-symbol-flaeche); height: var(--hw-groesse-symbol-flaeche);
+  border-radius: var(--hw-radius-s); background: var(--hw-akzent-flaeche); color: var(--hw-akzent-text);
+}
+.hw-zusagen b { display: block; font: var(--hw-schrift-zeilentitel); }
+.hw-zusagen span:not(.hw-symbol-flaeche) { display: block; font: var(--hw-schrift-lesezeile); color: var(--hw-text-gedaempft); }
+
+/* Steckbrief: eine Karte je Produkt – Name, Zweck, Eigenschaften als Pillen, darunter Zeilen „Begriff – Aussage“ */
+.hw-steckbrief { padding: 0; overflow: hidden; margin-top: var(--hw-abstand-l); }
+.hw-steckbrief header { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--hw-abstand-xs) var(--hw-abstand-m); padding: var(--hw-abstand-l) var(--hw-abstand-l) var(--hw-abstand-m); }
+.hw-steckbrief h3 { font: var(--hw-schrift-titel); margin: 0; }
+.hw-steckbrief .hw-zweck { flex: 1 1 14rem; font: var(--hw-schrift-lesezeile); color: var(--hw-text-gedaempft); }
+.hw-steckbrief .hw-eigenschaften { display: flex; flex-wrap: wrap; gap: var(--hw-abstand-xs); }
+.hw-steckbrief dl { margin: 0; border-top: 1px solid var(--hw-linie-dezent); }
+.hw-steckbrief dl > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: var(--hw-abstand-m); padding: var(--hw-abstand-s) var(--hw-abstand-l); }
+.hw-steckbrief dl > div + div { border-top: 1px solid var(--hw-linie-dezent); }
+.hw-steckbrief dt { display: flex; align-items: center; align-self: start; gap: var(--hw-abstand-s); font: var(--hw-schrift-zeilentitel); }
+.hw-steckbrief dt .hw-symbol { color: var(--hw-text-gedaempft); }
+.hw-steckbrief dd { margin: 0; font: var(--hw-schrift-lesezeile); }
+
+/* Regeln: dichte Liste „Begriff – Aussage“ ohne Karte (gilt für alles darüber) */
+.hw-regeln { margin: 0; padding: 0; list-style: none; }
+.hw-regeln li { display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: var(--hw-abstand-m); padding: var(--hw-abstand-s) 0; border-top: 1px solid var(--hw-linie-dezent); font: var(--hw-schrift-lesezeile); }
+.hw-regeln b { font: var(--hw-schrift-zeilentitel); }
+
+/* Fuß: Monogramm und Pflichtlinks */
+.hw-seitenfuss {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--hw-abstand-l);
+  max-width: var(--hw-groesse-seite-max); margin: 0 auto; padding: var(--hw-abstand-l);
+  border-top: 1px solid var(--hw-linie-dezent); font: var(--hw-schrift-meta); color: var(--hw-text-gedaempft);
+}
+.hw-seitenfuss img { height: var(--hw-abstand-l); }
+
+/* Schmal (unter 760 px – Media-Queries kennen keine Variablen): eine Spalte, Inhaltsverzeichnis als Leiste zum Wischen */
+@media (max-width: 760px) {
+  .hw-leseraster { grid-template-columns: minmax(0, 1fr); gap: var(--hw-abstand-l); padding-top: var(--hw-abstand-l); }
+  .hw-inhaltsleiste { position: static; flex-direction: row; overflow-x: auto; gap: var(--hw-abstand-xs); padding-bottom: var(--hw-abstand-xs); }
+  .hw-inhaltsleiste .hw-klein, .hw-inhaltsleiste hr, .hw-inhaltsleiste .hw-nur-breit { display: none; }
+  .hw-inhaltsleiste a { white-space: nowrap; background: var(--hw-element); }
+  .hw-marken-titel { font-size: 1.625rem; }
+  .hw-zusagen { grid-template-columns: minmax(0, 1fr); }
+  .hw-steckbrief dl > div, .hw-regeln li { grid-template-columns: minmax(0, 1fr); gap: calc(var(--hw-abstand-xs) / 2); }
+}

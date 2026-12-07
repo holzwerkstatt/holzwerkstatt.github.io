@@ -1,86 +1,144 @@
-<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>holzwerkstatt – Datenschutz / Privacy</title><link rel="stylesheet" href="style.css">
-<h1>Datenschutz – Apps von holzwerkstatt</h1>
-<p class="lang">Deutsch · <a href="#en">English</a> · Stand: Dezember 2026</p>
-<p>Diese Erklärung gilt für alle Apps von holzwerkstatt: <a href="#tracks">Tracks</a>, <a href="#papershare">PaperShare</a>, <a href="#wherelog">Wherelog</a>, <a href="#paperweek">Paperweek</a>, <a href="#intervals">Intervals</a> und <a href="#ivdrclient">iVDRclient</a> – und für diese Website.</p>
+<!doctype html>
+<html lang="de" class="hw-leseseite">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Aufbau und Gestaltung: holzwerkstatt/design, plattformen/corporate.md § 6.1 (H-022). Bausteine in assets/ (DESIGN-VERSION, DESIGN.sha256).
+     Eine Adresse für alle Sprachen: Deutsch, darunter Englisch (#en). Nur veröffentlichte Apps. -->
+<title>Datenschutz / Privacy – holzwerkstatt</title>
+<link rel="icon" href="assets/logo/favicon.svg">
+<link rel="stylesheet" href="assets/holzwerkstatt.css">
+<link rel="stylesheet" href="assets/komponenten.css">
+<link rel="stylesheet" href="assets/website.css">
+</head>
+<body>
+<header class="hw-seitenkopf">
+  <a href="index.html" aria-label="holzwerkstatt – Startseite">
+    <img class="hw-logo-hell" src="assets/logo/wortmarke-hell.svg" alt="holzwerkstatt">
+    <img class="hw-logo-dunkel" src="assets/logo/wortmarke-dunkel.svg" alt="holzwerkstatt">
+  </a>
+  <a class="hw-sprunglink" href="#en" hreflang="en" lang="en">English ↓</a>
+</header>
 
-<h2>Verantwortlich</h2>
-<p>holzwerkstatt – Ingenieurbüro für Software, Inhaber Rolf Theisinger, c/o Block Services, Stuttgarter Str. 106, 70736 Fellbach, Deutschland. E-Mail: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. Weitere Angaben im <a href="impressum.html">Impressum</a>.</p>
+<div class="hw-leseraster">
+  <nav class="hw-inhaltsleiste" aria-label="Inhalt">
+    <span class="hw-klein">Inhalt</span>
+    <a href="#kurz" aria-current="true">Kurz gesagt</a>
+    <a href="#intervals">Intervals</a>
+    <a href="#alle">Für alle Apps</a>
+    <a href="#website">Diese Website</a>
+    <a href="#verantwortlich" class="hw-nur-breit">Verantwortlich</a>
+    <a href="#rechte">Deine Rechte</a>
+    <hr>
+    <a href="#en" lang="en">English</a>
+  </nav>
 
-<h2>Für alle Apps</h2>
-<ul>
-<li><b>Keine Server, keine Daten bei uns.</b> holzwerkstatt betreibt keine Server. Was du in den Apps tust, erfahren wir nicht. Ausnahmen stehen unten: Testversionen und wenn du uns schreibst.</li>
-<li><b>Keine Werbung, kein Tracking.</b> Es gibt keine Analyse- oder Tracking-Werkzeuge und keinen Code von Drittanbietern in den Apps.</li>
-<li><b>Daten auf deinem Gerät.</b> Was eine App speichert, liegt auf deinem iPhone und – wenn du bei iCloud angemeldet bist und die App es nutzt – in deinem privaten iCloud bei Apple. holzwerkstatt hat darauf keinen Zugriff. Es gelten die Datenschutzbestimmungen von Apple.</li>
-<li><b>Gemeinsame Ablage nur mit Absicht.</b> Tracks und PaperShare legen ihre Ergebnisse in einer gemeinsamen Ablage ab (auf dem Gerät und in deinem privaten iCloud), damit andere holzwerkstatt-Apps sie nutzen können. Alle anderen Daten bleiben bei der App, die sie erstellt hat.</li>
-<li><b>Berechtigungen nur bei Bedarf.</b> Zugriffe wie Standort, Kalender oder Health fragt iOS dich vorher. Du kannst sie jederzeit in den Einstellungen ändern.</li>
-<li><b>Löschen.</b> Mit dem Löschen einer App werden ihre Daten auf dem Gerät gelöscht, sofern keine andere holzwerkstatt-App installiert ist. Daten in deinem iCloud verwaltest du in der App oder in den iCloud-Einstellungen.</li>
-<li><b>Testversionen (TestFlight).</b> Nutzt du eine Testversion, erhält holzwerkstatt über Apple die Absturzberichte und das Feedback, das du selbst sendest, sowie die E-Mail-Adresse, mit der du eingeladen wurdest. Wir nutzen sie nur, um Fehler zu beheben und dich zum Test einzuladen (Art. 6 Abs. 1 lit. b und f DSGVO), und löschen sie, wenn der Test endet oder du nicht mehr teilnehmen möchtest. Es gelten Apples Bestimmungen für TestFlight.</li>
-<li><b>Käufe.</b> In-App-Käufe wickelt Apple ab. holzwerkstatt erhält von Apple nur zusammengefasste Verkaufszahlen, keine Namen oder Zahlungsdaten.</li>
-<li><b>Wenn du uns schreibst.</b> Deine E-Mail und deine Angaben nutzen wir nur, um zu antworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO), und löschen sie, wenn die Sache erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht.</li>
-</ul>
+  <main>
+    <h1 class="hw-marken-titel">Datenschutz</h1>
+    <p class="hw-unterzeile">Für die Apps von holzwerkstatt und diese Website · Stand Dezember 2026</p>
 
-<h2>Diese Website</h2>
-<p>Die Website liegt bei <b>GitHub Pages</b> (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seiten auszuliefern und vor Missbrauch zu schützen (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf den EU-US Data Privacy Framework bzw. Standardvertragsklauseln. Wir selbst setzen keine Cookies, keine Analyse und keine Einbindungen Dritter ein. Details: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Issues im GitHub-Repository sind öffentlich – bitte schreib dort keine persönlichen Daten.</p>
+    <section id="kurz" aria-label="Kurz gesagt">
+      <ul class="hw-zusagen">
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#server-aus"/></svg></span>
+          <div><b>Keine Server</b><span>holzwerkstatt betreibt keine Server und erfährt nicht, was du in den Apps tust.</span></div></li>
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#auge-aus"/></svg></span>
+          <div><b>Kein Tracking</b><span>Keine Werbung, keine Analyse, kein Code von Drittanbietern.</span></div></li>
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg></span>
+          <div><b>Daten bei dir</b><span>Auf deinem iPhone und in deinem privaten iCloud. Wir haben keinen Zugriff.</span></div></li>
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#schild-haken"/></svg></span>
+          <div><b>Zugriff nur mit Erlaubnis</b><span>iOS fragt dich vorher. Du kannst es jederzeit in den Einstellungen ändern.</span></div></li>
+      </ul>
+    </section>
 
-<h2 id="tracks">Tracks</h2>
-<p><b>Standort</b> nur, während eine Aufnahme läuft oder du deinen Standort teilst. <b>Bewegungsdaten</b> (Bewegungsart) helfen, Wege zu erkennen. Sie bleiben auf dem Gerät. Aufnahmen liegen auf dem iPhone und in deinem privaten iCloud. PDF-Berichte auf Wunsch in iCloud Drive. <b>Live-Standort teilen:</b> Deine Position sehen über iCloud nur die Personen, die du einlädst – bis zum gewählten Ende. Danach wird sie aus iCloud gelöscht. <b>Kalender:</b> auf Wunsch trägt Tracks Aufnahmen in einen Kalender deiner Wahl ein. <b>Karten und Ortsnamen</b> kommen von Apple (MapKit). Dafür werden Kartenausschnitte bzw. Koordinaten an Apple übertragen. <b>Face ID</b> schützt auf Wunsch das Teilen. Die Prüfung macht iOS, die App erfährt nur „ja“ oder „nein“.</p>
+    <h2>Apps</h2>
+    <article class="hw-steckbrief hw-karte" id="intervals">
+      <header><h3>Intervals</h3><span class="hw-zweck">Intervall-Timer mit Sprachcoach</span>
+        <span class="hw-eigenschaften"><span class="hw-pille hw-pille--rand"><svg aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg>iPhone</span><span class="hw-pille hw-pille--rand"><svg aria-hidden="true"><use href="assets/symbole.svg#wolke"/></svg>Privates iCloud</span></span></header>
+      <dl>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#herz"/></svg>Health</dt><dd>Intervals lässt ein Training als Trainingseinheit laufen, damit Timer und Ansagen weiterlaufen, auch wenn du Musik hörst, und speichert abgeschlossene Trainings in Health.</dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#kalender"/></svg>Kalender</dt><dd>Auf Wunsch trägt Intervals Ergebnisse in Kalender deiner Wahl ein.</dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#liste"/></svg>Verlauf</dt><dd>Dein Trainingsverlauf (Timer, Zeiten, Sätze, Notizen) liegt nur in Intervals auf deinem iPhone. Andere Apps haben keinen Zugriff.</dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#wolke"/></svg>iCloud</dt><dd>Mit „Timer und Verlauf in iCloud“ liegen Timer und Verlauf zusätzlich in deinem privaten iCloud.</dd></div>
+        <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#auge-aus"/></svg>Weitergabe</dt><dd>Keine. Gesundheitsdaten werden nicht an holzwerkstatt oder Dritte übertragen.</dd></div>
+      </dl>
+    </article>
 
-<h2 id="papershare">PaperShare</h2>
-<p><b>Auswertung nur auf dem iPhone</b> – mit Apples Sprachmodell auf dem Gerät (Apple Intelligence, ohne Private Cloud Compute) und Apples Texterkennung. Kein Schreiben wird dafür an einen Server geschickt. <b>Mail-Postfächer:</b> verschlüsselte Verbindung (IMAP über TLS) direkt zu deinem Mail-Anbieter, nur lesend – nichts wird gelöscht, verschoben oder als gelesen markiert. Zuerst nur Betreff und Absender, ganze Mails nur, wenn sie nach einem Vertrag aussehen, aus dem Zeitraum und den Ordnern, die du wählst. Das Passwort liegt im Schlüsselbund dieses iPhones und wird nicht synchronisiert. <b>Scans und Dateien</b> über die Dokumentenkamera von iOS bzw. die Dateien-App. Verträge, Werte, Korrekturen und Schreiben liegen auf dem iPhone und in deinem privaten iCloud. <b>Verträge teilen:</b> Ein geteilter Vertrag ist über iCloud nur für die Personen sichtbar, die du einlädst, und nur zum Lesen. Die Einladung schickst du selbst über das Teilen-Menü von iOS. Beendest du das Teilen, wird er aus iCloud gelöscht. Namen der Empfänger zeigt die App aus iCloud an, gespeichert wird nur, was du selbst eingibst (Favoriten). <b>Kontakte:</b> Bei „Aus Kontakten wählen“ sieht die App nur den einen Kontakt, den du auswählst. Gelöschtes liegt 30 Tage unter „Zuletzt gelöscht“.</p>
+    <h2 id="alle">Für alle Apps</h2>
+    <ul class="hw-regeln">
+      <li><b>Keine Server</b><span>holzwerkstatt betreibt keine Server. Was du in den Apps tust, erfahren wir nicht. Ausnahmen: Testversionen und wenn du uns schreibst.</span></li>
+      <li><b>Kein Tracking</b><span>Es gibt keine Analyse- oder Tracking-Werkzeuge und keinen Code von Drittanbietern in den Apps.</span></li>
+      <li><b>Daten auf deinem Gerät</b><span>Was eine App speichert, liegt auf deinem iPhone und, wenn du bei iCloud angemeldet bist und die App es nutzt, in deinem privaten iCloud bei Apple. holzwerkstatt hat darauf keinen Zugriff. Es gelten die Datenschutzbestimmungen von Apple.</span></li>
+      <li><b>Berechtigungen</b><span>Zugriffe wie Kalender oder Health fragt iOS dich vorher. Du kannst sie jederzeit in den Einstellungen ändern.</span></li>
+      <li><b>Löschen</b><span>Mit dem Löschen einer App werden ihre Daten auf dem Gerät gelöscht. Daten in deinem iCloud verwaltest du in der App oder in den iCloud-Einstellungen.</span></li>
+      <li><b>Testversionen</b><span>Nutzt du eine Testversion (TestFlight), erhält holzwerkstatt über Apple die Absturzberichte und das Feedback, das du selbst sendest, sowie die E-Mail-Adresse, mit der du eingeladen wurdest. Wir nutzen sie nur, um Fehler zu beheben und dich zum Test einzuladen (Art. 6 Abs. 1 lit. b und f DSGVO), und löschen sie, wenn der Test endet oder du nicht mehr teilnehmen möchtest. Es gelten Apples Bestimmungen für TestFlight.</span></li>
+      <li><b>Käufe</b><span>In-App-Käufe wickelt Apple ab. holzwerkstatt erhält von Apple nur zusammengefasste Verkaufszahlen, keine Namen oder Zahlungsdaten.</span></li>
+      <li><b>Wenn du uns schreibst</b><span>Deine E-Mail und deine Angaben nutzen wir nur, um zu antworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO), und löschen sie, wenn die Sache erledigt ist und keine gesetzliche Aufbewahrungspflicht besteht.</span></li>
+    </ul>
 
-<h2 id="wherelog">Wherelog</h2>
-<p>Wherelog zählt deine Tage pro Land. Dafür notiert es deinen <b>Standort</b> nach größeren Ortswechseln (iOS startet die App dafür kurz, sie verfolgt dich nicht laufend) und auf Wunsch kurz genauer in der Nähe von Grenzen. Welches Land ein Ort ist, ermittelt die App auf dem Gerät mit eingebauten Ländergrenzen. <b>Bewegungsdaten:</b> auf Wunsch, ob das Gerät bewegt wurde, aus dem Verlauf, den iOS ohnehin führt. <b>Speicher:</b> Das Protokoll liegt nur im Speicher von Wherelog auf deinem iPhone und im eigenen iCloud-Container von Wherelog in deinem privaten iCloud, solange „Sichern in iCloud“ eingeschaltet ist (Standard, abschaltbar in den Einstellungen). Andere Apps, auch die von holzwerkstatt, haben keinen Zugriff darauf. Hat Tracks früher ein Protokoll geführt, übernimmt Wherelog es einmal in den eigenen Speicher. <b>Nachweis:</b> Das Protokoll ist gegen nachträgliche Änderungen gesichert. Für die Echtheit der Sicherungen nutzt Wherelog Apples App Attest. Dabei bestätigt Apple, dass die Sicherung von der echten App auf deinem Gerät stammt. Standorte werden dafür nicht an Apple geschickt. <b>Ortsnamen:</b> Im Reisenachweis fragt Wherelog Apple Karten nach den Namen der wenigen Orte, die du dort siehst (Start, Aufenthalte, Ziel). Dafür gehen nur diese Koordinaten an Apple. <b>Berichte und Export:</b> PDFs und der Export der Rohdaten verlassen das Gerät nur, wenn du sie selbst teilst oder sicherst. <b>Face ID</b> schützt auf Wunsch die Details. Die Prüfung macht iOS, die App erfährt nur „ja“ oder „nein“. <b>Käufe:</b> Test, Einmalkauf und Abo laufen über Apple (siehe oben).</p>
+    <h2 id="website">Diese Website</h2>
+    <p>Die Website liegt bei GitHub Pages (GitHub, Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse, um die Seiten auszuliefern und vor Missbrauch zu schützen (Art. 6 Abs. 1 lit. f DSGVO). Die Übermittlung in die USA stützt sich auf den EU-US Data Privacy Framework bzw. Standardvertragsklauseln. Wir selbst setzen keine Cookies, keine Analyse und keine Einbindungen Dritter ein. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Issues im GitHub-Repository sind öffentlich, bitte schreib dort keine persönlichen Daten.</p>
 
-<h2 id="paperweek">Paperweek</h2>
-<p>Paperweek liest deine <b>Kalender</b>, um sie als PDF zu drucken oder zu exportieren. Die Termine verlassen dein Gerät nur, wenn du ein PDF selbst teilst, druckst oder in iCloud Drive bzw. der Dateien-App speicherst.</p>
+    <h2 id="verantwortlich">Verantwortlich</h2>
+    <p>holzwerkstatt – Ingenieurbüro für Software, Inhaber Rolf Theisinger, c/o Block Services, Stuttgarter Str. 106, 70736 Fellbach, Deutschland. E-Mail: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. Weitere Angaben im <a href="impressum.html">Impressum</a>.</p>
 
-<h2 id="intervals">Intervals</h2>
-<p>Intervals nutzt <b>Health</b>, um ein Training als Trainingseinheit laufen zu lassen (damit Timer und Ansagen weiterlaufen, auch wenn du Musik hörst), und speichert abgeschlossene Trainings in Health. Auf Wunsch trägt es Ergebnisse in <b>Kalender</b> deiner Wahl ein. Dein Trainingsverlauf (Timer, Zeiten, Sätze, Notizen) liegt nur in Intervals auf deinem iPhone. Andere Apps haben keinen Zugriff. Mit „Timer und Verlauf in iCloud“ liegen Timer und Verlauf zusätzlich in deiner privaten iCloud. Gesundheitsdaten werden nicht an holzwerkstatt oder Dritte übertragen.</p>
+    <h2 id="rechte">Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib dafür an <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren. Fragen und Fehler zu den Apps auch öffentlich unter <a href="https://github.com/holzwerkstatt/holzwerkstatt.github.io/issues">GitHub Issues</a>.</p>
 
-<h2 id="ivdrclient">iVDRclient</h2>
-<p>iVDRclient verbindet sich nur mit <b>deinem eigenen VDR-Server</b> im lokalen Netzwerk oder über eine Verbindung, die du selbst einrichtest – für Streaming, Programmübersicht, Steuerung und Wake on LAN. Zugangsdaten bleiben auf deinem Gerät. Auf Wunsch trägt die App Sendungen in deinen <b>Kalender</b> ein. Auf deine Kontakte greift sie nicht zu.</p>
+    <section class="hw-sprachteil" id="en" lang="en">
+      <h1 class="hw-marken-titel">Privacy</h1>
+      <p class="hw-unterzeile">For the apps by holzwerkstatt and this website · As of December 2026</p>
 
-<h2>Deine Rechte</h2>
-<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO). Schreib dafür an <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+      <ul class="hw-zusagen">
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#server-aus"/></svg></span>
+          <div><b>No servers</b><span>holzwerkstatt runs no servers and doesn't learn what you do in the apps.</span></div></li>
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#auge-aus"/></svg></span>
+          <div><b>No tracking</b><span>No ads, no analytics, no third-party code.</span></div></li>
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg></span>
+          <div><b>Your data stays yours</b><span>On your iPhone and in your private iCloud. We have no access.</span></div></li>
+        <li class="hw-karte"><span class="hw-symbol-flaeche"><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#schild-haken"/></svg></span>
+          <div><b>Access only with permission</b><span>iOS asks you first. You can change it in Settings at any time.</span></div></li>
+      </ul>
 
-<h2>Kontakt</h2>
-<p>E-Mail: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a> · Fragen und Fehler zu den Apps auch öffentlich unter <a href="https://github.com/holzwerkstatt/holzwerkstatt.github.io/issues">github.com/holzwerkstatt/holzwerkstatt.github.io/issues</a>. · <a href="impressum.html">Impressum</a></p>
+      <h2>Apps</h2>
+      <article class="hw-steckbrief hw-karte" id="en-intervals">
+        <header><h3>Intervals</h3><span class="hw-zweck">Interval timer with voice coach</span>
+          <span class="hw-eigenschaften"><span class="hw-pille hw-pille--rand"><svg aria-hidden="true"><use href="assets/symbole.svg#telefon"/></svg>iPhone</span><span class="hw-pille hw-pille--rand"><svg aria-hidden="true"><use href="assets/symbole.svg#wolke"/></svg>Private iCloud</span></span></header>
+        <dl>
+          <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#herz"/></svg>Health</dt><dd>Uses Health to run a workout session, so timer and announcements keep running with music, and saves completed workouts to Health.</dd></div>
+          <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#kalender"/></svg>Calendar</dt><dd>If you like, it adds results to a calendar of your choice.</dd></div>
+          <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#liste"/></svg>History</dt><dd>Your workout history (timer, times, sets, notes) is kept only by Intervals on your iPhone. Other apps have no access.</dd></div>
+          <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#wolke"/></svg>iCloud</dt><dd>With “Timers and History in iCloud”, timers and history are also kept in your private iCloud.</dd></div>
+          <div><dt><svg class="hw-symbol" aria-hidden="true"><use href="assets/symbole.svg#auge-aus"/></svg>Sharing</dt><dd>None. Health data is not sent to holzwerkstatt or anyone else.</dd></div>
+        </dl>
+      </article>
 
-<hr>
-<h1 id="en">Privacy – apps by holzwerkstatt</h1>
-<p class="lang">As of December 2026</p>
-<p>This policy covers all apps by holzwerkstatt: Tracks, PaperShare, Wherelog, Paperweek, Intervals and iVDRclient – and this website.</p>
-<h2>Controller</h2>
-<p>holzwerkstatt – Ingenieurbüro für Software, owner Rolf Theisinger, c/o Block Services, Stuttgarter Str. 106, 70736 Fellbach, Germany. Email: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. See the <a href="impressum.html#en">legal notice</a>.</p>
-<h2>All apps</h2>
-<ul>
-<li><b>No servers, no data with us.</b> holzwerkstatt runs no servers and doesn't learn what you do in the apps. Exceptions below: beta versions and when you write to us.</li>
-<li><b>No ads, no tracking.</b> No analytics or tracking tools and no third-party code in the apps.</li>
-<li><b>Your data stays yours.</b> What an app stores is on your iPhone and – if you're signed in to iCloud and the app uses it – in your private iCloud with Apple. holzwerkstatt has no access to it. Apple's privacy policy applies.</li>
-<li><b>Shared library only on purpose.</b> Tracks and PaperShare keep their results in a shared library (on the device and in your private iCloud) so other holzwerkstatt apps can use them. All other data stays with the app that created it.</li>
-<li><b>Permissions only when needed.</b> iOS asks you before an app uses location, calendars or Health. You can change this in Settings at any time.</li>
-<li><b>Deleting.</b> Deleting an app deletes its data on the device, unless another holzwerkstatt app is installed.</li>
-<li><b>Beta versions (TestFlight).</b> holzwerkstatt receives, via Apple, crash reports and the feedback you send, and the email address you were invited with – used only to fix bugs and invite you (Art. 6(1)(b) and (f) GDPR), deleted when the test ends or you leave. Apple's TestFlight terms apply.</li>
-<li><b>Purchases.</b> In-app purchases are handled by Apple. holzwerkstatt only receives aggregated sales figures, no names or payment data.</li>
-<li><b>When you write to us.</b> Your email is used only to reply (Art. 6(1)(b) or (f) GDPR) and deleted when the matter is closed, unless the law requires keeping it.</li>
-</ul>
-<h2>This website</h2>
-<p>Hosted on GitHub Pages (GitHub, Inc., USA). GitHub processes technically necessary data such as your IP address to deliver the pages and prevent abuse (Art. 6(1)(f) GDPR). Transfers to the USA rely on the EU-US Data Privacy Framework or standard contractual clauses. We use no cookies, analytics or third-party embeds. See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
-<h2>Tracks</h2>
-<p>Location only while recording or sharing your location. Motion activity helps detect the kind of trip and stays on the device. Recordings are on your iPhone and in your private iCloud, PDF reports in iCloud Drive if you choose. Live location is shown via iCloud only to the people you invite, until the end you chose, then deleted. Optional calendar entries. Maps and place names from Apple (MapKit). Face ID, if enabled, is checked by iOS. The app only learns yes or no.</p>
-<h2>PaperShare</h2>
-<p>All analysis on the iPhone (Apple's on-device model, no Private Cloud Compute, and Apple's text recognition). Mailboxes: encrypted IMAP connection straight to your mail provider, read only. First only subject and sender, whole mails only when they look like a contract. Password in this iPhone's keychain, not synced. Contracts and letters on the iPhone and in your private iCloud. A shared contract is visible via iCloud only to the people you invite, read only. Ending sharing deletes it from iCloud. The contact picker shows the app only the contact you pick.</p>
-<h2>Wherelog</h2>
-<p>Counts your days per country: notes your location after larger moves (iOS wakes the app briefly, no continuous tracking), optionally more precisely near borders. The country is determined on the device. Motion, if you allow it: whether the device moved, from the history iOS keeps anyway. Storage: the log is kept only in Wherelog's storage on your iPhone and in Wherelog's own container in your private iCloud while iCloud backup is on (the default, can be switched off in Settings). Other apps, also those by holzwerkstatt, have no access to it. A log kept earlier by Tracks is taken over once into Wherelog's storage. The log is protected against later changes. Apple's App Attest confirms backups come from the genuine app – no locations are sent to Apple for this. Place names: in a trip proof Wherelog asks Apple Maps for the names of the few places shown there (start, stays, destination), sending only those coordinates. Reports and exports leave the device only when you share or save them yourself. Face ID, if enabled, protects the details. iOS does the check, the app only learns yes or no. Trial, one-time purchase and subscription are handled by Apple (see above).</p>
-<h2>Paperweek</h2>
-<p>Reads your calendars to print or export them as PDF. Events leave your device only when you share, print or save a PDF yourself.</p>
-<h2>Intervals</h2>
-<p>Uses Health to run a workout session (so timer and announcements keep running with music) and saves completed workouts to Health. If you like, it adds them to a calendar. Your workout history (timer, times, sets, notes) is kept only by Intervals on your iPhone. Other apps have no access. With “Timers and History in iCloud”, timers and history are also kept in your private iCloud. Health data is not sent to holzwerkstatt or anyone else.</p>
-<h2>iVDRclient</h2>
-<p>Connects only to your own VDR server, on your local network or via a connection you set up yourself. Credentials stay on your device. Optional calendar entries for programmes. No access to your contacts.</p>
-<h2>Your rights</h2>
-<p>You have the right of access, rectification, erasure, restriction, data portability and objection (Art. 15–21 GDPR) – write to <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. You may also lodge a complaint with a data protection supervisory authority.</p>
-<h2>Contact</h2>
-<p>Email: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a> · Questions and bugs also publicly at <a href="https://github.com/holzwerkstatt/holzwerkstatt.github.io/issues">github.com/holzwerkstatt/holzwerkstatt.github.io/issues</a> (please no personal data). · <a href="impressum.html#en">Legal notice</a></p>
+      <h2 id="en-alle">All apps</h2>
+      <ul class="hw-regeln">
+        <li><b>No servers</b><span>holzwerkstatt runs no servers and doesn't learn what you do in the apps. Exceptions: beta versions and when you write to us.</span></li>
+        <li><b>No tracking</b><span>No analytics or tracking tools and no third-party code in the apps.</span></li>
+        <li><b>Data on your device</b><span>What an app stores is on your iPhone and, if you're signed in to iCloud and the app uses it, in your private iCloud with Apple. holzwerkstatt has no access to it. Apple's privacy policy applies.</span></li>
+        <li><b>Permissions</b><span>iOS asks you before an app uses calendars or Health. You can change this in Settings at any time.</span></li>
+        <li><b>Deleting</b><span>Deleting an app deletes its data on the device. You manage data in your iCloud in the app or in iCloud settings.</span></li>
+        <li><b>Beta versions</b><span>holzwerkstatt receives, via Apple, crash reports and the feedback you send, and the email address you were invited with. Used only to fix bugs and invite you (Art. 6(1)(b) and (f) GDPR), deleted when the test ends or you leave. Apple's TestFlight terms apply.</span></li>
+        <li><b>Purchases</b><span>In-app purchases are handled by Apple. holzwerkstatt only receives aggregated sales figures, no names or payment data.</span></li>
+        <li><b>When you write to us</b><span>Your email is used only to reply (Art. 6(1)(b) or (f) GDPR) and deleted when the matter is closed, unless the law requires keeping it.</span></li>
+      </ul>
+
+      <h2 id="en-website">This website</h2>
+      <p>Hosted on GitHub Pages (GitHub, Inc., USA). GitHub processes technically necessary data such as your IP address to deliver the pages and prevent abuse (Art. 6(1)(f) GDPR). Transfers to the USA rely on the EU-US Data Privacy Framework or standard contractual clauses. We use no cookies, analytics or third-party embeds. See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+      <h2 id="en-verantwortlich">Controller</h2>
+      <p>holzwerkstatt – Ingenieurbüro für Software, owner Rolf Theisinger, c/o Block Services, Stuttgarter Str. 106, 70736 Fellbach, Germany. Email: <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. See the <a href="impressum.html#en">legal notice</a>.</p>
+
+      <h2 id="en-rechte">Your rights</h2>
+      <p>You have the right of access, rectification, erasure, restriction, data portability and objection (Art. 15–21 GDPR). Write to <a href="mailto:slog.haven-61@icloud.com">slog.haven-61@icloud.com</a>. You may also lodge a complaint with a data protection supervisory authority. Questions and bugs also publicly at <a href="https://github.com/holzwerkstatt/holzwerkstatt.github.io/issues">GitHub Issues</a> (please no personal data).</p>
+    </section>
+  </main>
+</div>
+
+<footer class="hw-seitenfuss">
+  <span><img class="hw-logo-hell" src="assets/logo/monogramm-hell.svg" alt="holzwerkstatt"><img class="hw-logo-dunkel" src="assets/logo/monogramm-dunkel.svg" alt="holzwerkstatt"></span>
+  <span><a href="impressum.html">Impressum</a> · <a href="privacy.html">Datenschutz</a> · <a href="#en" lang="en">Privacy</a></span>
+</footer>
+</body>
 </html>
