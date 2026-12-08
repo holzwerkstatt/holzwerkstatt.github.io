@@ -17,3 +17,4 @@
   (Links und Anker, Farbprüfung `pruefen-farben.mjs` aus design, Sprachwahl, Bilder hell/dunkel/schmal).
   Was nicht geprüft ist, ausdrücklich „nicht geprüft“ nennen.
 - Vor jedem Merge `/code-review` anbieten.
+- PRs füllen „Geprüft“ und „Nicht geprüft“ aus (`.github/pull_request_template.md`). `main` ist geschützt: Mergen nur mit grünen Prüfungen.
